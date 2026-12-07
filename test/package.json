@@ -13,6 +13,6 @@
     "dotenv": "16.0.1",
     "dotenv-expand": "^8.0.3",
     "node-fetch": "2.6.7",
-    "ava": "4.3.0"
+    "ava": "8.6.0"
   }
 }
